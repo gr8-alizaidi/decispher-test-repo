@@ -1,0 +1,40 @@
+{
+  "schema": "decispher-context-map/v1",
+  "generatedAt": "2026-12-11T19:27:10.141Z",
+  "project": {
+    "id": "ebd80dbb-8b07-4780-8f2b-901786ca77c2",
+    "name": "Test"
+  },
+  "company": {
+    "id": "ca0f90e7-9740-4175-b41c-625d4718a054"
+  },
+  "spine": [],
+  "topics": [],
+  "mcp": {
+    "endpoint": null,
+    "tools": [
+      "decispher.check_intent",
+      "decispher.get_constraints",
+      "decispher.check_conventions",
+      "decispher.get_context_for_file",
+      "decispher.get_context_for_topic",
+      "decispher.list_topics",
+      "decispher.search_decisions",
+      "decispher.get_decision",
+      "decispher.get_related_context",
+      "decispher.ask_knowledge_base",
+      "decispher.capture_decision",
+      "decispher.update_context_metadata",
+      "decispher.store_read",
+      "decispher.store_write",
+      "decispher.session_record",
+      "decispher.store_link",
+      "decispher.store_list",
+      "decispher.remember",
+      "decispher.get_memory",
+      "decispher.copy_chat",
+      "decispher.paste_chat",
+      "decispher.list_clips"
+    ]
+  }
+}
