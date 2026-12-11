@@ -1,6 +1,6 @@
 {
   "schema": "decispher-context-map/v1",
-  "generatedAt": "2026-12-11T19:27:10.141Z",
+  "generatedAt": "2026-12-11T19:29:56.256Z",
   "project": {
     "id": "ebd80dbb-8b07-4780-8f2b-901786ca77c2",
     "name": "Test"
@@ -9,7 +9,19 @@
     "id": "ca0f90e7-9740-4175-b41c-625d4718a054"
   },
   "spine": [],
-  "topics": [],
+  "topics": [
+    {
+      "id": "c/ali-abbas-mxjau4s2/gaming",
+      "label": "Gaming",
+      "description": null,
+      "unitCount": 3,
+      "spineUnitCount": 0,
+      "expansionUnitCount": 3,
+      "tokensInStub": 0,
+      "stubPath": ".decispher/topics/c/ali-abbas-mxjau4s2/gaming.md",
+      "mcpTool": "decispher.get_context_for_topic"
+    }
+  ],
   "mcp": {
     "endpoint": null,
     "tools": [
