@@ -1,0 +1,15 @@
+# Generated or owned by tooling
+.decispher/
+.claude/
+.codex/
+.cursor/
+.grok/
+AGENTS.md
+CLAUDE.md
+pnpm-lock.yaml
+dist/
+.next/
+.turbo/
+next-env.d.ts
+test-results/
+playwright-report/

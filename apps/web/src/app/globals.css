@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+/* Classes used by workspace UI packages must be scanned too. */
+@source '../../../../packages/game-ui/src';
+
+@theme {
+  --color-night: #0f0a2e;
+  --color-panel: #1e1b4b;
+  --color-accent: #facc15;
+}
+
+body {
+  @apply bg-night min-h-dvh text-white antialiased;
+}
+
+@utility btn {
+  @apply bg-accent text-night inline-block cursor-pointer rounded-xl border-b-4 border-yellow-700 px-5 py-2 font-extrabold tracking-wide uppercase active:translate-y-0.5 active:border-b-2;
+}

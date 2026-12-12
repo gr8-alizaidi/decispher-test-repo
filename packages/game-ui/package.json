@@ -1,0 +1,25 @@
+{
+  "name": "@repo/game-ui",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./renderer": "./src/renderer.ts",
+    "./react": "./src/react/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@repo/game-sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "@repo/typescript-config": "workspace:*",
+    "typescript": "~6.0.3",
+    "react": "^19.3.1",
+    "@types/react": "^19.3.3"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}
