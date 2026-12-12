@@ -1,24 +1,24 @@
 {
   "$schema": "https://decispher.com/schemas/context-rules/v1.json",
   "specVersion": "2.0.0",
-  "generatedAt": "2026-12-11T19:29:56.256Z",
+  "generatedAt": "2026-12-12T14:57:52.518Z",
   "companyId": "ca0f90e7-9740-4175-b41c-625d4718a054",
   "projectId": "ebd80dbb-8b07-4780-8f2b-901786ca77c2",
   "meta": {
-    "totalRules": 3,
+    "totalRules": 21,
     "rulesByType": {
-      "decision": 1,
-      "convention": 1,
-      "constraint": 0,
+      "decision": 8,
+      "convention": 2,
+      "constraint": 5,
       "rationale": 0,
       "ownership": 0,
       "history": 0,
-      "plan": 1
+      "plan": 6
     },
     "rulesBySeverity": {
-      "CRITICAL": 0,
-      "HIGH": 0,
-      "MEDIUM": 2,
+      "CRITICAL": 1,
+      "HIGH": 4,
+      "MEDIUM": 15,
       "LOW": 1
     },
     "generator": "decispher-context-map@1.0.0"
@@ -32,6 +32,105 @@
     }
   },
   "rules": [
+    {
+      "id": "0d121df7-a47c-4848-8566-2eff22e8767c",
+      "type": "constraint",
+      "title": "Avoid public chat, data collection, and cash prizes for child privacy compliance",
+      "severity": "CRITICAL",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "privacy",
+        "compliance",
+        "child-safety",
+        "chat"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"0d121df7-a47c-4848-8566-2eff22e8767c\" })"
+    },
+    {
+      "id": "0595503a-7f64-4d7d-88f2-354825f3c16a",
+      "type": "constraint",
+      "title": "Child safety and privacy: no open chat, minimal data, no cash prizes",
+      "severity": "HIGH",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "privacy",
+        "compliance",
+        "ads"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"0595503a-7f64-4d7d-88f2-354825f3c16a\" })"
+    },
+    {
+      "id": "cd4c07e0-aec7-4520-9651-3cfdbb66afaf",
+      "type": "decision",
+      "title": "Define core user experience flow as four-step instant play",
+      "severity": "HIGH",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "user-flow",
+        "product-design",
+        "ux"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"cd4c07e0-aec7-4520-9651-3cfdbb66afaf\" })"
+    },
+    {
+      "id": "6f4de3fe-2e4c-48ae-ad0e-dae710eaa101",
+      "type": "constraint",
+      "title": "Licensing: verify code/asset licenses; don't copy JindoBlu; check Poki exclusivity",
+      "severity": "HIGH",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "legal",
+        "licensing",
+        "distribution"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"6f4de3fe-2e4c-48ae-ad0e-dae710eaa101\" })"
+    },
+    {
+      "id": "a2636db9-b835-49be-91bb-f21eb6cfe28a",
+      "type": "constraint",
+      "title": "Poki standard partnership web exclusivity constraint",
+      "severity": "HIGH",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "poki",
+        "licensing",
+        "game-distribution",
+        "contracts"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"a2636db9-b835-49be-91bb-f21eb6cfe28a\" })"
+    },
     {
       "id": "e233e375-7c66-487e-9b2e-d5b33814c1c5",
       "type": "plan",
@@ -54,9 +153,194 @@
       "mcpFetch": "decispher.get_decision({ decisionId: \"e233e375-7c66-487e-9b2e-d5b33814c1c5\" })"
     },
     {
+      "id": "96f3b111-e5bb-4e1e-8a00-f48ab2cda5b0",
+      "type": "decision",
+      "title": "Design monetization directly into shared game SDK",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "monetization",
+        "advertisements",
+        "game-sdk",
+        "sdk"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"96f3b111-e5bb-4e1e-8a00-f48ab2cda5b0\" })"
+    },
+    {
+      "id": "1c03aae8-2583-4a4a-87db-54bb1545bac7",
+      "type": "plan",
+      "title": "First 12 games to implement and their priority",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "roadmap",
+        "games"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"1c03aae8-2583-4a4a-87db-54bb1545bac7\" })"
+    },
+    {
+      "id": "67d780b3-6eb8-4b5f-a421-933eca3631d8",
+      "type": "constraint",
+      "title": "Keep gamebase data separate for visibility and monetization control",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "data-architecture",
+        "gamebase",
+        "monetization",
+        "visibility"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"67d780b3-6eb8-4b5f-a421-933eca3631d8\" })"
+    },
+    {
+      "id": "c1e43c38-af0d-435f-abff-244b77304dbc",
+      "type": "plan",
+      "title": "Launch platform with 12 core games before expanding catalog",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "roadmap",
+        "product-strategy",
+        "game-development",
+        "mvp"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"c1e43c38-af0d-435f-abff-244b77304dbc\" })"
+    },
+    {
+      "id": "8f90b2b8-6ac5-4f4a-becd-15c82eb6d585",
+      "type": "decision",
+      "title": "Monetization: ads built into the shared SDK via Google H5 Games Ads",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [
+        "packages/advertisements"
+      ],
+      "tags": [
+        "gaming",
+        "monetization",
+        "ads"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"8f90b2b8-6ac5-4f4a-becd-15c82eb6d585\" })"
+    },
+    {
+      "id": "601900c1-dd53-4b9d-991a-64f3ec7cea38",
+      "type": "convention",
+      "title": "Monorepo layout and common GameLogic interface for every game",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [
+        "apps/web",
+        "apps/game-server",
+        "packages/game-sdk",
+        "packages/games"
+      ],
+      "tags": [
+        "gaming",
+        "architecture",
+        "game-sdk"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [
+          "apps/web",
+          "apps/game-server",
+          "packages/game-sdk",
+          "packages/games"
+        ],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"601900c1-dd53-4b9d-991a-64f3ec7cea38\" })"
+    },
+    {
+      "id": "f286945e-081b-41c8-b899-d121d1da8d00",
+      "type": "decision",
+      "title": "Multiplayer: private invite rooms only at launch, 30 Hz authoritative server for real-time",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "multiplayer",
+        "colyseus",
+        "infrastructure"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"f286945e-081b-41c8-b899-d121d1da8d00\" })"
+    },
+    {
+      "id": "3ecdd11b-5309-4819-b172-522fc8c7564f",
+      "type": "decision",
+      "title": "Product positioning: social mini-game platform, not a conventional portal",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "product",
+        "strategy"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"3ecdd11b-5309-4819-b172-522fc8c7564f\" })"
+    },
+    {
+      "id": "915b8736-605c-4acb-89d0-b5eea68cb5c3",
+      "type": "plan",
+      "title": "Roadmap (12 weeks) and success metrics",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "roadmap",
+        "metrics"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"915b8736-605c-4acb-89d0-b5eea68cb5c3\" })"
+    },
+    {
       "id": "a00fefe9-f7f8-4a28-8cad-3ea8e34dd7ae",
       "type": "decision",
-      "title": "Support single player, local multiplayer, and VS AI game modes",
+      "title": "Separate game logic from game rendering",
       "severity": "MEDIUM",
       "status": "active",
       "affectedFiles": [],
@@ -73,6 +357,79 @@
         "exemptPatterns": []
       },
       "mcpFetch": "decispher.get_decision({ decisionId: \"a00fefe9-f7f8-4a28-8cad-3ea8e34dd7ae\" })"
+    },
+    {
+      "id": "95a04255-602d-4508-a2fb-e0977a24d1d7",
+      "type": "plan",
+      "title": "Social differentiators: Mini-game Olympics, Ghost Challenge, Daily Championship, Phone as Controller",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "features",
+        "social",
+        "retention"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"95a04255-602d-4508-a2fb-e0977a24d1d7\" })"
+    },
+    {
+      "id": "e4cc3a2b-152d-4d35-b65f-7e77c07499da",
+      "type": "decision",
+      "title": "Tech stack: Next.js + Phaser + Colyseus in a Turborepo/pnpm monorepo",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "stack",
+        "architecture",
+        "pnpm"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"e4cc3a2b-152d-4d35-b65f-7e77c07499da\" })"
+    },
+    {
+      "id": "9a611e7f-0848-49e4-8078-1140a67bc5e2",
+      "type": "plan",
+      "title": "Traffic strategy: SEO game pages, shareable challenge cards, platform distribution",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "gaming",
+        "seo",
+        "growth",
+        "distribution"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"9a611e7f-0848-49e4-8078-1140a67bc5e2\" })"
+    },
+    {
+      "id": "64a772c8-cadf-45f2-b199-eb34f4f37652",
+      "type": "decision",
+      "title": "Use Colyseus for multiplayer room handling and state sync",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [],
+      "tags": [
+        "colyseus",
+        "multiplayer",
+        "networking",
+        "game-servers"
+      ],
+      "supersededBy": null,
+      "enforcement": {
+        "blockOnViolation": false,
+        "requiresExplicitOverride": false,
+        "filePatterns": [],
+        "exemptPatterns": []
+      },
+      "mcpFetch": "decispher.get_decision({ decisionId: \"64a772c8-cadf-45f2-b199-eb34f4f37652\" })"
     },
     {
       "id": "9c7d8faa-7a2a-46ba-80aa-ab2cb56e1ef0",
