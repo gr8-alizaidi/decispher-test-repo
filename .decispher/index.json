@@ -1,6 +1,6 @@
 {
   "schema": "decispher-context-map/v1",
-  "generatedAt": "2026-12-11T19:29:56.256Z",
+  "generatedAt": "2026-12-12T14:57:52.518Z",
   "project": {
     "id": "ebd80dbb-8b07-4780-8f2b-901786ca77c2",
     "name": "Test"
@@ -8,16 +8,22 @@
   "company": {
     "id": "ca0f90e7-9740-4175-b41c-625d4718a054"
   },
-  "spine": [],
+  "spine": [
+    {
+      "id": "0d121df7-a47c-4848-8566-2eff22e8767c",
+      "title": "Avoid public chat, data collection, and cash prizes for child privacy compliance",
+      "severity": "CRITICAL"
+    }
+  ],
   "topics": [
     {
       "id": "c/ali-abbas-mxjau4s2/gaming",
       "label": "Gaming",
       "description": null,
-      "unitCount": 3,
-      "spineUnitCount": 0,
-      "expansionUnitCount": 3,
-      "tokensInStub": 0,
+      "unitCount": 21,
+      "spineUnitCount": 1,
+      "expansionUnitCount": 20,
+      "tokensInStub": 61,
       "stubPath": ".decispher/topics/c/ali-abbas-mxjau4s2/gaming.md",
       "mcpTool": "decispher.get_context_for_topic"
     }

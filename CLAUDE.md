@@ -24,7 +24,7 @@ constraints. Skipping it risks violating active rules.
 
 ## Always apply
 
-_No always-apply rules yet — fetch via MCP when working on a topic._
+- **Avoid public chat, data collection, and cash prizes for child privacy compliance** (CRITICAL) — The platform must omit open public chat features, excessive personal data gathering, and cash-prize tournaments to comply with child-directed privacy regulations.
 
 ## When working on a topic
 
